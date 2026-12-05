@@ -386,7 +386,7 @@ webkit.orgwebkitgtk.orgwebobjects.co.ukwebobjects.comweb
 cn!www.support.apple.com
 cnxp.apple.com
 cn
-á)
+ø*
 CATEGORY-AI-!CNagentclientprotocol.comai.meta.com	ai.studioaicode.googleapis.comaida.googleapis.comaidemos.meta.comaisandbox-pa.googleapis.comaistudio.google.comant.devanthropic.comanthropic.teamantigravity-unleash.googantigravity.googleantspace.devanythingllm.comarena.aiartificialanalysis.aibard.google.comcerebras.aichat.comchatbotclaude.comchatgpt.comchatgpt.livekit.cloudchatgpt.site	chutes.aicici.com
 !cn
 ciciai.com
@@ -413,9 +413,9 @@ mozilla.aimuse.ainotebook.googlenotebook.google.comnoteb
 notegpt.ionousresearch.comnovelai.netoaistatic.comoaistatsig.comoaiusercontent.com
 ollama.comopal.googleopal.google.com
 openai.com!openai.com.cdn.cloudflare.net
-openai.org
+openai.orgopenaimerge.com
 openart.aiopenclaw.aiopencode.aiopenrouter.aiopenspec.devoystermercury.topperplexity.aiperplexity.complannotator.aipoe.com
-poecdn.netpplx.ai&"proactivebackend-pa.googleapis.com	qoder.com#robinfrontend-pa.googleapis.comsider.aisora.comspicywriter.comstitch.withgoogle.comsyntx.aitalkai.info	tapnow.aithemeforest.nettrae.ai
+poecdn.netpplx.ai&"proactivebackend-pa.googleapis.com	qoder.com#robinfrontend-pa.googleapis.comsearchgpt.comsider.aisora.comspicywriter.comstitch.withgoogle.comsyntx.aitalkai.info	tapnow.aithemeforest.nettrae.ai
 !cn
 tripo3d.aiturn.livekit.cloudtypesafe.aivibes.aiwindsurf.buildwindsurf.comx.ai
 youmind.aiyoumind.comyoumind.siteai.google.dev%!alkalicore-pa.clients6.google.com+'alkalimakersuite-pa.clients6.google.com!antigravity-pa.googleapis.comantigravity.googleapis.com)%appsgenaiserver-pa.clients.google.com*&appsgenaiserver-pa.clients6.google.com%!appsgenaiserver-pa.googleapis.com8browser-intake-datadoghq.com
@@ -424,6 +424,10 @@ youmind.aiyoumind.comyoumind.siteai.google.dev%!alkalicore
 	telemetry:'copilot-telemetry.githubusercontent.com
 	telemetry$ copilot-workspace.githubnext.com0,copilotprodattachments.blob.core.windows.net%!daily-cloudcode-pa.googleapis.com#geminiweb-pa.clients.google.com$ geminiweb-pa.clients6.google.com5"http-intake.logs.us5.datadoghq.com
 	telemetry notebooklm-pa.googleapis.comnotebooklm.googleapis.com/o1158394.ingest.us.sentry.io
+	telemetry4o207216.ingest.sentry.io
+ads
+	telemetry7o207216.ingest.us.sentry.io
+ads
 	telemetry3o33249.ingest.sentry.io
 ads
 	telemetry6o33249.ingest.us.sentry.io
@@ -2004,11 +2008,15 @@ redkix.comrocksdb.comrocksdb.netrocksdb.orgshopfacebook.
 NETFLIXfast.com
 netflix.canetflix.comnetflix.com.edgesuite.netnetflix.netnetflixdnstest0.comnetflixdnstest1.comnetflixdnstest10.comnetflixdnstest2.comnetflixdnstest3.comnetflixdnstest4.comnetflixdnstest5.comnetflixdnstest6.comnetflixdnstest7.comnetflixdnstest8.comnetflixdnstest9.comnetflixinvestor.comnetflixtechblog.comnflxext.comnflximg.comnflximg.netnflxsearch.net
 nflxso.netnflxvideo.net62(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$73(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$1-(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$40(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
-§
+¾
 OPENAIchat.comchatgpt.comchatgpt.livekit.cloudchatgpt.site
 crixet.comhost.livekit.cloudoaistatic.comoaistatsig.comoaiusercontent.com
 openai.com!openai.com.cdn.cloudflare.net
-openai.orgsora.comturn.livekit.cloud8browser-intake-datadoghq.com
+openai.orgopenaimerge.comsearchgpt.comsora.comturn.livekit.cloud8browser-intake-datadoghq.com
+ads
+	telemetry4o207216.ingest.sentry.io
+ads
+	telemetry7o207216.ingest.us.sentry.io
 ads
 	telemetry3o33249.ingest.sentry.io
 ads
@@ -2053,9 +2061,10 @@ telega.one
 telegra.phtelegram-cdn.orgtelegram.dogtelegram.metelegram.orgtelegram.space
 telesco.pe
 tg.devton.orgtoncenter.com	tx.meusercontent.dev
-°
+¹
 
-TIKTOK!analytics.tiktok.com
+TIKTOK*analytics.tiktok.com
+!cn
 adsbytedapm.com
 !cn
 muscdn.com
