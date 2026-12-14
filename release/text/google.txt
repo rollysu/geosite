@@ -198,6 +198,7 @@ domain:foofle.com
 domain:froogle.com
 domain:fuchsia.dev
 domain:g-tun.com
+domain:g.ai
 domain:g.cn:@cn
 domain:g.co
 domain:g.dev
